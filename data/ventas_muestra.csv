@@ -1,0 +1,31 @@
+order_id,order_date,customer,category,product,channel,units,unit_price
+1001,2026-01-05,Ana Ruiz,Electrónica,Auriculares,Online,2,35.0
+1002,2026-01-08,Carlos Pérez,Hogar,Lámpara,Marketplace,1,28.0
+1003,2026-01-11,Lucía Gómez,Deportes,Botella térmica,Online,3,18.0
+1004,2026-01-14,Marcos Díaz,Electrónica,Teclado,Tienda física,1,52.0
+1005,2026-01-19,Sofía Torres,Moda,Camiseta,Online,4,16.0
+1006,2026-01-22,Pedro León,Hogar,Organizador,Marketplace,2,14.0
+1007,2026-02-02,Ana Ruiz,Electrónica,Mouse,Online,2,24.0
+1008,2026-02-05,Carlos Pérez,Deportes,Cuerda de saltar,Tiendas,3,12.0
+1009,2026-02-09,Lucía Gómez,Moda,Zapatillas,Online,1,74.0
+1010,2026-02-12,Marcos Díaz,Hogar,Almohada,Marketplace,2,21.0
+1011,2026-02-15,Sofía Torres,Electrónica,Monitor,Tienda física,1,180.0
+1012,2026-02-19,Pedro León,Deportes,Proteína,Online,2,33.0
+1013,2026-03-03,Ana Ruiz,Moda,Jeans,Online,2,48.0
+1014,2026-03-06,Carlos Pérez,Hogar,Set de cocina,Marketplace,1,65.0
+1015,2026-03-10,Lucía Gómez,Electrónica,Webcam,Online,3,29.0
+1016,2026-03-14,Marcos Díaz,Deportes,Guantes,Tiendas,4,11.0
+1017,2026-03-18,Sofía Torres,Moda,Chaqueta,Tienda física,1,96.0
+1018,2026-03-22,Pedro León,Hogar,Taza,Online,6,9.0
+1019,2026-04-04,Ana Ruiz,Electrónica,Tablet,Marketplace,1,220.0
+1020,2026-04-08,Carlos Pérez,Deportes,Colchoneta,Online,2,27.0
+1021,2026-04-12,Lucía Gómez,Moda,Blusa,Tienda física,2,31.0
+1022,2026-04-16,Marcos Díaz,Hogar,Sábanas,Marketplace,1,58.0
+1023,2026-04-20,Sofía Torres,Electrónica,Power bank,Online,3,19.0
+1024,2026-04-25,Pedro León,Deportes,Mancuernas,Tiendas,1,44.0
+1025,2026-05-02,Ana Ruiz,Moda,Vestido,Online,1,83.0
+1026,2026-05-06,Carlos Pérez,Hogar,Estante,Marketplace,1,110.0
+1027,2026-05-09,Lucía Gómez,Electrónica,Smartwatch,Online,1,155.0
+1028,2026-05-13,Marcos Díaz,Deportes,Gorra,Tiendas,5,9.0
+1029,2026-05-16,Sofía Torres,Moda,Calcetines,Tienda física,6,7.0
+1030,2026-05-18,Pedro León,Hogar,Funda cojín,Online,4,13.0
